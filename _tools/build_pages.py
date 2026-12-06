@@ -21,9 +21,9 @@ FORBIDDEN = ["\u2014", "\u2013", "&mdash;", "&ndash;", "&#8212;", "&#8211;"]
 # file -> (title, description, canonical path)
 PAGES = {
     "index.html": (
-        "Darc: Dark Mode for Safari, Free on iPhone and Mac",
-        "Darc is a free Safari extension that gives bright websites a real dark theme and dark-only "
-        "websites a light one, on iPhone, iPad and Mac. No account needed.",
+        "Darc: Dark Mode for Safari on iPhone, iPad and Mac",
+        "Darc is a Safari extension that gives bright websites a real dark theme and dark-only "
+        "websites a light one, on iPhone, iPad and Mac. Free to download, no ads, no account needed.",
         "",
     ),
     "support.html": (
@@ -35,12 +35,12 @@ PAGES = {
     "privacy.html": (
         "Darc Privacy Policy: Safari Dark Mode App",
         "How Darc handles your data: pages are restyled on your device and your browsing never leaves "
-        "Safari. Services used by the free app, consent choices and your rights.",
+        "Safari. No ads or tracking. The services the app uses, when analytics runs and your rights.",
         "privacy.html",
     ),
     "terms.html": (
         "Darc Terms of Use: Safari Dark Mode App",
-        "The terms for using Darc, the free dark mode extension for Safari: the free version, ads, the optional unlock, subscriptions, refunds and what paid-app buyers keep.",
+        "The terms for using Darc, the dark mode extension for Safari: Darc Monthly, Darc Yearly and Darc Lifetime, auto-renewal, cancelling, refunds and what paid-app buyers keep.",
         "terms.html",
     ),
     "404.html": (
@@ -210,7 +210,7 @@ def main():
         with open(path, "w", encoding="utf-8") as handle:
             handle.write(source)
         print("built", page)
-    write_sitemap("2026-11-15")
+    write_sitemap("2026-12-06")
 
 
 if __name__ == "__main__":
